@@ -1,0 +1,156 @@
+body {
+    margin: 0px;
+    font-family: "Poppins";
+}
+
+nav {
+    border-bottom: 1px solid #133A5E24;
+}
+
+.upper-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px #9393938C solid;
+    padding: 16px;
+    padding-left: 40px;
+    color: #ACA9A9;
+}
+
+.lower-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 16px;
+    padding-bottom: 18px;
+}
+
+.logo {
+    margin-right: auto;
+}
+
+.links {
+    width: 500px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 40px;
+
+}
+
+.signin-btn {
+    width: 110px;
+    height: 40px;
+    color: white;
+    background-color: #133A5E;
+    border: solid 1px #133A5E;
+    border-radius: 32px;
+    cursor: pointer;
+
+}
+
+.banner {
+    height: 560px;
+    background-image: url(./assets/images/contact/contact-banner.png);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 50px;
+    color: white;
+    margin-bottom: 65px;
+}
+
+.second-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 120px;
+}
+
+.content {
+    width: 900px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+    font-size: 30px;
+}
+
+.content img {
+    margin-bottom: 45px;
+}
+
+.content div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.third-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px;
+}
+
+form {
+    width: 468px;
+}
+
+form button {
+    all: unset;
+    height: 60px;
+    width: 100%;
+    border-radius: 16px;
+    background-color: #133A5E;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    text-align: center;
+    cursor: pointer;
+}
+
+input {
+    all: unset;
+    height: 35px;
+    background: #F3F3F3;
+    border-radius: 16px;
+    padding-left: 5px;
+
+}
+
+textarea {
+    all: unset;
+    height: 160px;
+    background: #F3F3F3;
+    border-radius: 16px;
+    padding-left: 5px;
+}
+
+footer {
+    margin-top: 200px;
+    background-color: #F3F3F3;
+    height: 440px;
+    padding: 45px;
+}
+
+.main-footer {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #CFB7A0;
+}
+
+
+.main-footer .contact {
+    font-size: 22px;
+    display: flex;
+    flex-direction: column;
+    width: 286px;
+
+}
+
+.main-footer .contact .links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 55px;
+}
